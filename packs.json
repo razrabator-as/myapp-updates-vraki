@@ -1,4 +1,4 @@
-{"format": 1, "pack": 5, "tasks": [
+{"format": 1, "pack": 6, "tasks": [
 {"id": "warmup-001", "game": "warmup", "level": "common", "q": "Сколько ног у краба вместе с клешнями?", "options": ["Шесть", "Восемь", "Десять"], "answer": 2, "explanation": "У краба восемь ног для ходьбы и две клешни.", "source": "https://en.wikipedia.org/wiki/Crab", "topic": "краб"},
 {"id": "warmup-002", "game": "warmup", "level": "common", "q": "Из чего делают попкорн?", "options": ["Из гороха", "Из риса", "Из кукурузы"], "answer": 2, "explanation": "Зерно кукурузы лопается, когда вода внутри превращается в пар.", "source": "https://en.wikipedia.org/wiki/Popcorn", "topic": "попкорн"},
 {"id": "warmup-003", "game": "warmup", "level": "common", "q": "Из чего делают курагу?", "options": ["Из слив", "Из персиков", "Из абрикосов"], "answer": 2, "explanation": "Курага — это сушёные абрикосы без косточки.", "source": "https://en.wikipedia.org/wiki/Dried_apricot", "topic": "курага"},
@@ -617,6 +617,11 @@
 {"id": "phrase-065", "game": "phrase", "level": "common", "q": "Леший открыл в лесу кафе и подаёт…"},
 {"id": "phrase-066", "game": "phrase", "level": "common", "q": "Верблюд пришёл в парикмахерскую и попросил…"},
 {"id": "phrase-067", "game": "phrase", "level": "common", "q": "Тролль под мостом берёт за проход…"},
+{"id": "phrase-068", "game": "phrase", "level": "common", "q": "Бабушкин свитер ожил и первым делом…"},
+{"id": "phrase-069", "game": "phrase", "level": "common", "q": "Капитан дальнего плавания боится только…"},
+{"id": "phrase-070", "game": "phrase", "level": "common", "q": "На уроке физкультуры осьминог лучше всех…"},
+{"id": "phrase-071", "game": "phrase", "level": "common", "q": "Мороженое растаяло от стыда, когда узнало…"},
+{"id": "phrase-072", "game": "phrase", "level": "common", "q": "Письмо в бутылке приплыло, а в нём всего одно слово: …"},
 {"id": "phrase-073", "game": "phrase", "level": "common", "q": "Король издал указ: по вторникам всем носить на голове…"},
 {"id": "phrase-074", "game": "phrase", "level": "common", "q": "Лев ушёл из цирка и теперь работает…"},
 {"id": "phrase-075", "game": "phrase", "level": "common", "q": "Тигр перекрасил полоски в горошек, чтобы…"},
