@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "1.0.0-alpha.17",
+  "versionCode": 19,
+  "versionName": "1.0.0-alpha.18",
   "apkUrl": "https://github.com/razrabator-as/myapp-updates-vraki/releases/latest/download/app-debug.apk",
   "url": "https://github.com/razrabator-as/myapp-updates-vraki/releases/latest/download/app-debug.apk",
-  "sha256": "c13878e77feb87abacf8e5646c4b38d2dade940a3b95e45159e1298414e30a7c",
-  "notes": "- «Шпион» и «Крокодил»: карточка под пальцем больше не мигает.\n- У ведущего одна шапка.\n- Исправлен голос в нескольких фразах.\n- В «Допиши» вернулись пять фраз."
+  "sha256": "6114d8e1284106c2d017c88effbf5d580c7632fcc8c251cc3fcfd4f2f071abac",
+  "notes": "- Кнопка «Выйти» на телефоне: уйти одному или закончить для всех.\n- «Шпион» и «Крокодил»: карточка под пальцем больше не мигает.\n- У ведущего одна шапка.\n- Исправлен голос в нескольких фразах."
 }
