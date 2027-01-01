@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "1.0.0-alpha.16",
+  "versionCode": 18,
+  "versionName": "1.0.0-alpha.17",
   "apkUrl": "https://github.com/razrabator-as/myapp-updates-vraki/releases/latest/download/app-debug.apk",
   "url": "https://github.com/razrabator-as/myapp-updates-vraki/releases/latest/download/app-debug.apk",
-  "sha256": "f49afac863317bc3265d6880ddfe60893c43024abde5a5a60a16ef5a5fa173ba",
-  "notes": "- Новый живой голос ведущего.\n- Часть вопросов в «Блефе», «Разогреве» и «Шпионе» тоже читает живой голос.\n- Новогоднее оформление.\n- Тосты на паузе «По рюмашке?».\n- Именинник.\n- Кнопка «Завершить игру».\n- «18+» выключается нажатием на значок.\n- Игра больше не идёт сама, когда все ушли.\n- Телефон сам восстанавливается после зависания.\n- Смайлики в ряд."
+  "sha256": "c13878e77feb87abacf8e5646c4b38d2dade940a3b95e45159e1298414e30a7c",
+  "notes": "- «Шпион» и «Крокодил»: карточка под пальцем больше не мигает.\n- У ведущего одна шапка.\n- Исправлен голос в нескольких фразах.\n- В «Допиши» вернулись пять фраз."
 }
